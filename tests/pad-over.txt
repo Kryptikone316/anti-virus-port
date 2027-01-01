@@ -1,0 +1,27 @@
+# level 20: drop until the bottle fills, then pick TITLE SCREEN (run with level=20 in save.txt)
+30 START
+32
+200 DOWN
+230
+240 DOWN
+270
+280 DOWN
+310
+320 DOWN
+350
+360 DOWN
+390
+400 DOWN
+430
+440 DOWN
+470
+480 DOWN
+510
+520 DOWN
+550
+560 DOWN
+590
+700 DOWN
+702
+720 A
+722

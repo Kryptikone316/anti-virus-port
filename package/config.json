@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "antivirus",
+  "name": "Anti-Virus",
+  "launcher": "Anti-Virus.sh",
+  "launch": {
+    "type": "native",
+    "binary": "antivirus.mipsel"
+  },
+  "required_file_sets": [
+    ["gamedata/antivirus.dat"]
+  ]
+}

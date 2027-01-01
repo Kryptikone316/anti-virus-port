@@ -1,0 +1,25 @@
+# title: move to LEVEL and raise it to 3, then down to SPEED and change it, then start
+30 DOWN
+32
+40 RIGHT
+42
+44 RIGHT
+46
+60 DOWN
+62
+70 RIGHT
+72
+120 START
+122
+# play: a few moves
+260 LEFT
+262
+270 A
+272
+320 DOWN
+360
+# pause, wait, resume
+400 START
+402
+600 START
+602

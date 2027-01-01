@@ -1,0 +1,10 @@
+Anti-Virus needs files from the original game, which are not part of this port. Copy them into this folder.
+
+Both downloads are on Todd Cope's page: https://www.t3-i.com/scripts/pages/project.php?id=anti-virus
+
+Needed:
+  antivirus.dat               from "Anti-Virus v1.0 Linux" (anti-virus-1.0-linux.zip, in its antivirus folder)
+
+For music:
+  01 - Chill Remix.ogg        from "Anti-Virus Soundtrack (Ogg Vorbis)"
+  02 - Level Complete.ogg     (same download)
